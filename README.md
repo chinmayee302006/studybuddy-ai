@@ -215,7 +215,7 @@ You can test the complete end-to-end academic workflow in under 2 minutes:
 
 ---
 
-## 🗺️ Future Roadmap (CLA 2 & CLA 3)
+## 🗺️ Future Roadmap 
 
-- **CLA 2 (Assessment & Diagnostics):** Automated diagnostic quiz generation, Bloom's taxonomy difficulty grading, Bayesian Knowledge Tracing, and knowledge gap detection.
-- **CLA 3 (Adaptive Learning Loop):** Spaced repetition flashcards based on individual forgetting curves, viva voce practice mode, and personalized revision timetables.
+Automated diagnostic quiz generation, Bloom's taxonomy difficulty grading, Bayesian Knowledge Tracing, and knowledge gap detection.
+Spaced repetition flashcards based on individual forgetting curves, viva voce practice mode, and personalized revision timetables.
